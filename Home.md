@@ -11,7 +11,7 @@ Este proyecto tiene como objetivo la publicación, cuidado y aprendizaje de dife
 ## 📌 Integrantes  
 
 ### 📷 Juan Daniel Cordoba  
-![Foto](URL_DE_LA_IMAGEN)  
+![Foto](WhatsApp Image 2025-02-01 at 10.31.25 AM.jpeg)  
 **Rol:**  desarrollador FrontEnd  
 **Bio:** he tenido experiencia creando diferentes paginas web, desarroador FullStack.  
 
