@@ -11,7 +11,7 @@ Este proyecto tiene como objetivo la publicación, cuidado y aprendizaje de dife
 ## 📌 Integrantes  
 
 ### 📷 Juan Daniel Cordoba  
-<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/e4c6e2a310ff7ed7ff50e8a1b2537f680d0efc82/WhatsApp%20Image%202025-02-01%20at%2010.31.25%20AM.jpeg width="300">  
+<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/e4c6e2a310ff7ed7ff50e8a1b2537f680d0efc82/WhatsApp%20Image%202025-02-01%20at%2010.31.25%20AM.jpeg width="200">  
 
 **Rol:**  desarrollador FrontEnd  
 **Bio:** he tenido experiencia creando diferentes paginas web, desarroador FullStack.  
@@ -23,28 +23,28 @@ Este proyecto tiene como objetivo la publicación, cuidado y aprendizaje de dife
 **Bio:** [Breve descripción]  
 
 ### 📷 ANDRES SANTIAGO SAENZ OROZCO 
-<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/1df0bc390d5bb252e4dff3b738a416b76a90b504/visualizacion.jpg width="300"> 
+<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/1df0bc390d5bb252e4dff3b738a416b76a90b504/visualizacion.jpg width="200"> 
  
 **Rol:** [Ejemplo: QA Tester]  
 **Bio:** [Breve descripción]  
 
 
 ### 📷 ALEJANDRA ABAUNZA SUÁREZ 
-<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/1df0bc390d5bb252e4dff3b738a416b76a90b504/visualizacion.jpg width="300"> 
+<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/1df0bc390d5bb252e4dff3b738a416b76a90b504/visualizacion.jpg width="200"> 
  
 **Rol:** [Ejemplo: QA Tester]  
 **Bio:** [Breve descripción]  
 
 
 ### 📷 SEBASTIAN FORERO MORENO  
-<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/1df0bc390d5bb252e4dff3b738a416b76a90b504/visualizacion.jpg width="300">
+<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/1df0bc390d5bb252e4dff3b738a416b76a90b504/visualizacion.jpg width="200">
   
 **Rol:** [Ejemplo: QA Tester]  
 **Bio:** [Breve descripción]  
 
 
 ### 📷  Juan Daniel Vargas
-<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/1df0bc390d5bb252e4dff3b738a416b76a90b504/visualizacion.jpg width="300">  
+<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/1df0bc390d5bb252e4dff3b738a416b76a90b504/visualizacion.jpg width="200">  
 
 **Rol:** [Ejemplo: QA Tester]  
 **Bio:** [Breve descripción]  
