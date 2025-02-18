@@ -15,30 +15,30 @@ Este proyecto tiene como objetivo la publicación, cuidado y aprendizaje de dife
 **Rol:**  desarrollador FrontEnd  
 **Bio:** he tenido experiencia creando diferentes paginas web, desarroador FullStack.  
 
-### 📷 Nombre 2  
+### 📷 CAROL FERNANDA RIOS RODRIGUEZ 
 ![Foto](URL_DE_LA_IMAGEN)  
 **Rol:** [Ejemplo: Diseñador UX/UI]  
 **Bio:** [Breve descripción]  
 
-### 📷 Nombre 3  
+### 📷 ANDRES SANTIAGO SAENZ OROZCO 
 ![Foto](URL_DE_LA_IMAGEN)  
 **Rol:** [Ejemplo: QA Tester]  
 **Bio:** [Breve descripción]  
 
 
-### 📷 Nombre 4  
+### 📷 ALEJANDRA ABAUNZA SUÁREZ 
 ![Foto](URL_DE_LA_IMAGEN)  
 **Rol:** [Ejemplo: QA Tester]  
 **Bio:** [Breve descripción]  
 
 
-### 📷 Nombre 5  
+### 📷 SEBASTIAN FORERO MORENO  
 ![Foto](URL_DE_LA_IMAGEN)  
 **Rol:** [Ejemplo: QA Tester]  
 **Bio:** [Breve descripción]  
 
 
-### 📷 Nombre 6  
+### 📷  Juan Daniel Vargas
 ![Foto](URL_DE_LA_IMAGEN)  
 **Rol:** [Ejemplo: QA Tester]  
 **Bio:** [Breve descripción]  
