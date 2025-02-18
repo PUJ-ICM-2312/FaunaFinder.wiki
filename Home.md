@@ -17,7 +17,7 @@ Este proyecto tiene como objetivo la publicación, cuidado y aprendizaje de dife
 **Bio:** he tenido experiencia creando diferentes paginas web, desarroador FullStack.  
 
 ### 📷 CAROL FERNANDA RIOS RODRIGUEZ 
-<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/1df0bc390d5bb252e4dff3b738a416b76a90b504/visualizacion.jpg width="300"> 
+<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/1df0bc390d5bb252e4dff3b738a416b76a90b504/visualizacion.jpg width="200"> 
   
 **Rol:** [Ejemplo: Diseñador UX/UI]  
 **Bio:** [Breve descripción]  
