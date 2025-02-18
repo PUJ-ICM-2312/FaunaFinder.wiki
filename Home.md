@@ -1,5 +1,5 @@
 # FaunaFinder - Wiki  
-## Equipo 4  
+## Foráneos ING   
 
 ## Bienvenidos a la Wiki del proyecto **FaunaFinder**.  
 Este proyecto tiene como objetivo la publicación, cuidado y aprendizaje de diferentes especies, para el ojo publico. 
