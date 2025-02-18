@@ -48,6 +48,8 @@ Este proyecto tiene como objetivo la publicación, cuidado y aprendizaje de dife
 
 **Rol:** [Ejemplo: QA Tester]  
 **Bio:** [Breve descripción]  
+
+
 ---
 
 
