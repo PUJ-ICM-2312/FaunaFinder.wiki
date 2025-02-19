@@ -41,7 +41,7 @@ Este proyecto tiene como objetivo la publicación, cuidado y aprendizaje de dife
 ### 📷 SEBASTIAN FORERO MORENO  
 <img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/29c1fa77c68269503c5f8987ef03d30840a661bf/sebastian.jpeg width="200">
   
-**Rol:** QA Tester 
+**Rol:** QA Tester  
 **Bio:** [Breve descripción]  
 
 
