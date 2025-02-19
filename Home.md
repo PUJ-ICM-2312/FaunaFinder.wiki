@@ -5,7 +5,9 @@
 Este proyecto tiene como objetivo la publicación, cuidado y aprendizaje de diferentes especies, para el ojo publico. 
 
 ---
-![Vista previa de FaunaFinder](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2M4aXlmN2Q4ZXVybWUyZXoydzY3M3E5dGlnb3dtcjJxdGEwZzJ3aCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/eVReh57TszRLDr8UFf/giphy.gif)
+<img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2M4aXlmN2Q4ZXVybWUyZXoydzY3M3E5dGlnb3dtcjJxdGEwZzJ3aCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/eVReh57TszRLDr8UFf/giphy.gif" 
+     width="200">
+
 ---
 
 ## 📌 Integrantes  
