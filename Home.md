@@ -54,5 +54,5 @@ Este proyecto tiene como objetivo la publicación, cuidado y aprendizaje de dife
 
 ---
 
-
+[ver PDF](https://github.com/PUJ-ICM-2312/FaunaFinder/blob/68732c40ba8be18c6a2efd67c86af6c5861f17b5/FaunaFinder.pdf)
 
