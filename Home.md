@@ -62,7 +62,7 @@ Este proyecto tiene como objetivo la publicación, cuidado y aprendizaje de dife
 
 # Diagramas de Clase
 
-<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/b1bebe6e696ecda54d6cd576cae2c8d15ba0de48/imagen_2025-02-19_150602976.png width="400">
+<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/b1bebe6e696ecda54d6cd576cae2c8d15ba0de48/imagen_2025-02-19_150602976.png width="600">
 
 
 ---
