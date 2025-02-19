@@ -32,7 +32,7 @@ Este proyecto tiene como objetivo la publicación, cuidado y aprendizaje de dife
 
 
 ### 📷 ALEJANDRA ABAUNZA SUÁREZ 
-<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/1df0bc390d5bb252e4dff3b738a416b76a90b504/visualizacion.jpg width="200"> 
+<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/be28590ce1e1edefb89f09bcfb2444a261828bdd/ale.jpeg width="200"> 
  
 **Rol:** [Ejemplo: QA Tester]  
 **Bio:** [Breve descripción]  
@@ -46,7 +46,7 @@ Este proyecto tiene como objetivo la publicación, cuidado y aprendizaje de dife
 
 
 ### 📷  Juan Daniel Vargas
-<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/1df0bc390d5bb252e4dff3b738a416b76a90b504/visualizacion.jpg width="200">  
+<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/be28590ce1e1edefb89f09bcfb2444a261828bdd/JD.jpeg width="200">  
 
 **Rol:** [Ejemplo: QA Tester]  
 **Bio:** [Breve descripción]  
