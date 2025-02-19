@@ -26,7 +26,7 @@ Este proyecto tiene como objetivo la publicación, cuidado y aprendizaje de dife
 
 ### 📷 Andrés Santiago Sáenz Orozco 
 <img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/1df0bc390d5bb252e4dff3b738a416b76a90b504/visualizacion.jpg width="200"> 
- 
+
 **Rol:** Desarrollador FrontEnd  
 **Bio:** Experiencia en organizacion de proyectos  
 
