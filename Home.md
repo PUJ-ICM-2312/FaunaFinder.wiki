@@ -10,14 +10,14 @@ Este proyecto tiene como objetivo la publicación, cuidado y aprendizaje de dife
 
 ## 📌 Integrantes  
 
-### 📷 Juan Daniel Cordoba  
+### 📷 Juan Daniel Cordoba  https://github.com/PUJ-ICM-2312/FaunaFinder/wiki/_new
 <img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/e4c6e2a310ff7ed7ff50e8a1b2537f680d0efc82/WhatsApp%20Image%202025-02-01%20at%2010.31.25%20AM.jpeg width="200">  
 
 **Rol:**  desarrollador FrontEnd  
 **Bio:** he tenido experiencia creando diferentes paginas web, desarroador FullStack.  
 
 ### 📷 CAROL FERNANDA RIOS RODRIGUEZ 
-<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/1df0bc390d5bb252e4dff3b738a416b76a90b504/visualizacion.jpg width="200"> 
+<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/29c1fa77c68269503c5f8987ef03d30840a661bf/carol.jpeg width="200"> 
   
 **Rol:** [Ejemplo: Diseñador UX/UI]  
 **Bio:** [Breve descripción]  
