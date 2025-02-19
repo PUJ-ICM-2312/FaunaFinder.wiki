@@ -25,7 +25,7 @@ Este proyecto tiene como objetivo la publicación, cuidado y aprendizaje de dife
 **Bio:** [Breve descripción]  
 
 ### 📷 Andrés Santiago Sáenz Orozco 
-<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/1df0bc390d5bb252e4dff3b738a416b76a90b504/visualizacion.jpg width="200"> 
+<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/38f33a0299b678c9839f3b6899dd4b5c6daa5a5d/WhatsApp%20Image%202025-02-19%20at%202.15.03%20PM.jpeg width="200"> 
 
 **Rol:** Desarrollador FrontEnd  
 **Bio:** Experiencia en organizacion de proyectos  
