@@ -8,7 +8,8 @@ Este proyecto tiene como objetivo la publicación, cuidado y aprendizaje de dife
 <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2M4aXlmN2Q4ZXVybWUyZXoydzY3M3E5dGlnb3dtcjJxdGEwZzJ3aCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/eVReh57TszRLDr8UFf/giphy.gif" 
      width="250">
 
----
+--- 
+
 
 ## 📌 Integrantes  
 
@@ -53,6 +54,15 @@ Este proyecto tiene como objetivo la publicación, cuidado y aprendizaje de dife
 
 
 ---
+# Casos de Uso
+
+
+---
+# Diagramas de Clase
+
+<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/b1bebe6e696ecda54d6cd576cae2c8d15ba0de48/imagen_2025-02-19_150602976.png width="400">
+---
+
 
 [FaunaFinder](https://github.com/PUJ-ICM-2312/FaunaFinder/blob/68732c40ba8be18c6a2efd67c86af6c5861f17b5/FaunaFinder.pdf)
 
