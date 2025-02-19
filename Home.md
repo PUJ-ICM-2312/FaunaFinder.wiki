@@ -12,7 +12,7 @@ Este proyecto tiene como objetivo la publicación, cuidado y aprendizaje de dife
 
 ## 📌 Integrantes  
 
-### 📷 Juan Daniel Cordoba  https://github.com/PUJ-ICM-2312/FaunaFinder/wiki/_new
+### 📷 Juan Daniel Cordoba  
 <img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/e4c6e2a310ff7ed7ff50e8a1b2537f680d0efc82/WhatsApp%20Image%202025-02-01%20at%2010.31.25%20AM.jpeg width="200">  
 
 **Rol:**   Product Owner  
