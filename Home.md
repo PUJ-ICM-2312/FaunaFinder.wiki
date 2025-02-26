@@ -33,7 +33,7 @@ Este proyecto tiene como objetivo la publicación, cuidado y aprendizaje de dife
 
 
 ### 📷 ALEJANDRA ABAUNZA SUÁREZ 
-<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/be28590ce1e1edefb89f09bcfb2444a261828bdd/ale.jpeg width="200"> 
+<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/be28590ce1e1edefb89f09bcfb2444a261828bdd/ale.jpeg width="200" style="border-radius: 50%; border: 5px solid #000;"> 
  
 **Rol:** DevOps  
 **Bio:** Un poco de experiencia creando páginas web
