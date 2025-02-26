@@ -50,7 +50,7 @@ Este proyecto tiene como objetivo la publicación, cuidado y aprendizaje de dife
 <img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/be28590ce1e1edefb89f09bcfb2444a261828bdd/JD.jpeg width="200">  
 
 **Rol:** Backend Developer  
-**Bio:** [Breve descripción]  
+**Bio:** Ingeniero de sistemas nacido el 21 de Agosto de 2002, actualmente estudiando en la universidad Javeriana 
 
 
 ---
