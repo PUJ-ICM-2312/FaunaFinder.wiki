@@ -23,7 +23,7 @@ Este proyecto tiene como objetivo la publicación, cuidado y aprendizaje de dife
 <img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/29c1fa77c68269503c5f8987ef03d30840a661bf/carol.jpeg width="200"> 
   
 **Rol:**  Diseñador UX/UI  
-**Bio:** [Breve descripción]  
+**Bio:** alta experiencia en arquitectura de sofware, con bastante experiencia con diferentes grupos de trabajo  
 
 ### 📷 Andrés Santiago Sáenz Orozco 
 <img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/38f33a0299b678c9839f3b6899dd4b5c6daa5a5d/WhatsApp%20Image%202025-02-19%20at%202.15.03%20PM.jpeg width="200"> 
