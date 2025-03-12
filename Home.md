@@ -43,7 +43,7 @@ Este proyecto tiene como objetivo la publicación, cuidado y aprendizaje de dife
 <img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/29c1fa77c68269503c5f8987ef03d30840a661bf/sebastian.jpeg width="200">
   
 **Rol:** QA Tester  
-**Bio:** [Breve descripción]  
+**Bio:** Ingeniero de sistemas en formación, experiencia en el análisis de datos y creación de páginas web y su desarrollo.  
 
 
 ### 📷  Juan Daniel Vargas
