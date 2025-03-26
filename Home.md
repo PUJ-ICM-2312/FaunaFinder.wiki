@@ -1,7 +1,7 @@
 # FaunaFinder - Wiki  
 ## Foráneos ING   
 
-### 🦁El primer paso para proteger nuestra fauna es conocer a la misma🦁
+### 🦁El primer paso para proteger nuestra fauna es conocer la misma🦁
 
 ## Bienvenidos a la Wiki del proyecto **FaunaFinder**.  
 Este proyecto tiene como objetivo la publicación, cuidado y aprendizaje de diferentes especies, para el ojo publico. 
