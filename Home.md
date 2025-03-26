@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="URL_DEL_LOGO"](https://github.com/PUJ-ICM-2312/FaunaFinder/blob/f29b4845ad202714e684a2e0d77aba60167cd634/logo.jpeg) alt="FaunaFinder Logo" width="150" height="150" style="border-radius: 50%;">
+  <img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/f29b4845ad202714e684a2e0d77aba60167cd634/logo.jpeg  width="150" height="150" style="border-radius: 50%;">
 </p>
 
 # 🦁 FaunaFinder - Wiki  
