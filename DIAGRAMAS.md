@@ -1,7 +1,8 @@
 # Casos de Uso
 
 
-<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/2a3ac859b2a7e39406a94efe815dd1a572799e79/casosdeuso.jpg width="600">
+<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/2a3ac859b2a7e39406a94efe815dd1a572799e79/casosdeuso.jpg width="600"
+
 
 ---
 
