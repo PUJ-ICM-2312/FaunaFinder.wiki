@@ -13,3 +13,6 @@
 
 ---
 # Historias de Usuarios
+
+
+[Historias de usuario](https://github.com/PUJ-ICM-2312/FaunaFinder/issues)
