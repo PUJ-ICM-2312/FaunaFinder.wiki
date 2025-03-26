@@ -1,6 +1,8 @@
 # FaunaFinder - Wiki  
 ## Foráneos ING   
 
+### El primer paso para proteger nuestra fauna es conocer a la misma
+
 ## Bienvenidos a la Wiki del proyecto **FaunaFinder**.  
 Este proyecto tiene como objetivo la publicación, cuidado y aprendizaje de diferentes especies, para el ojo publico. 
 
@@ -57,6 +59,8 @@ Este proyecto tiene como objetivo la publicación, cuidado y aprendizaje de dife
 
 # Casos de Uso
 
+<img >
+<img >
 
 ---
 
@@ -67,6 +71,17 @@ Este proyecto tiene como objetivo la publicación, cuidado y aprendizaje de dife
 
 ---
 
+# Historias de usuario
+
+[Historias de usuario](https://github.com/PUJ-ICM-2312/FaunaFinder/issues)
+
+---
+
+# Propuesta
 
 [FaunaFinder](https://github.com/PUJ-ICM-2312/FaunaFinder/blob/68732c40ba8be18c6a2efd67c86af6c5861f17b5/FaunaFinder.pdf)
+
+
+[Mockups](https://www.figma.com/design/qmQq1oZ4Zw4WsqEtGL2Hlm/Fauna-Finder?node-id=0-1&p=f)
+
 
