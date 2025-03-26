@@ -1,58 +1,65 @@
-# FaunaFinder - Wiki  
-## Foráneos ING   
+# 🦁 FaunaFinder - Wiki  
 
-### 🦁El primer paso para proteger nuestra fauna es conocer la misma🦁
+## 🌍 Conoce y Protege Nuestra Fauna  
 
-## Bienvenidos a la Wiki del proyecto **FaunaFinder**.  
-Este proyecto tiene como objetivo la publicación, cuidado y aprendizaje de diferentes especies, para el ojo publico. 
+### 📢 *El primer paso para proteger nuestra fauna es conocerla*  
+
+Bienvenidos a la Wiki del proyecto **FaunaFinder**.  
+Este proyecto busca la publicación, cuidado y aprendizaje de diferentes especies, haciéndolas accesibles al público.  
 
 ---
-<img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2M4aXlmN2Q4ZXVybWUyZXoydzY3M3E5dGlnb3dtcjJxdGEwZzJ3aCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/eVReh57TszRLDr8UFf/giphy.gif" 
-     width="250">
 
---- 
+![Fauna](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2M4aXlmN2Q4ZXVybWUyZXoydzY3M3E5dGlnb3dtcjJxdGEwZzJ3aCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/eVReh57TszRLDr8UFf/giphy.gif)
 
+---
 
-## 📌 Integrantes  
+## 📌 Equipo de Trabajo  
 
-### 📷 Juan Daniel Cordoba  
-<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/e4c6e2a310ff7ed7ff50e8a1b2537f680d0efc82/WhatsApp%20Image%202025-02-01%20at%2010.31.25%20AM.jpeg width="200">  
+### 📷 Juan Daniel Córdoba  
+![Juan Daniel Córdoba](https://github.com/PUJ-ICM-2312/FaunaFinder/blob/e4c6e2a310ff7ed7ff50e8a1b2537f680d0efc82/WhatsApp%20Image%202025-02-01%20at%2010.31.25%20AM.jpeg)  
 
-**Rol:**   Product Owner  
-**Bio:** he tenido experiencia creando diferentes paginas web, desarroador FullStack.  
+- **Rol:** Product Owner  
+- **Bio:** Experiencia en desarrollo FullStack y creación de páginas web.  
 
-### 📷 CAROL FERNANDA RIOS RODRIGUEZ 
-<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/29c1fa77c68269503c5f8987ef03d30840a661bf/carol.jpeg width="200"> 
-  
-**Rol:**  Diseñador UX/UI  
-**Bio:** alta experiencia en arquitectura de sofware, con bastante experiencia con diferentes grupos de trabajo  
+---  
 
-### 📷 Andrés Santiago Sáenz Orozco 
-<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/38f33a0299b678c9839f3b6899dd4b5c6daa5a5d/WhatsApp%20Image%202025-02-19%20at%202.15.03%20PM.jpeg width="200"> 
+### 📷 Carol Fernanda Ríos Rodríguez  
+![Carol Fernanda Ríos](https://github.com/PUJ-ICM-2312/FaunaFinder/blob/29c1fa77c68269503c5f8987ef03d30840a661bf/carol.jpeg)  
 
-**Rol:** Desarrollador FrontEnd  
-**Bio:** Experiencia en organizacion de proyectos  
+- **Rol:** Diseñadora UX/UI  
+- **Bio:** Experta en arquitectura de software y trabajo colaborativo.  
 
+---
 
-### 📷 ALEJANDRA ABAUNZA SUÁREZ 
-<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/be28590ce1e1edefb89f09bcfb2444a261828bdd/ale.jpeg width="200"> 
- 
-**Rol:** DevOps  
-**Bio:** Un poco de experiencia creando páginas web
+### 📷 Andrés Santiago Sáenz Orozco  
+![Andrés Santiago Sáenz](https://github.com/PUJ-ICM-2312/FaunaFinder/blob/38f33a0299b678c9839f3b6899dd4b5c6daa5a5d/WhatsApp%20Image%202025-02-19%20at%202.15.03%20PM.jpeg)  
 
+- **Rol:** Desarrollador FrontEnd  
+- **Bio:** Especializado en organización de proyectos.  
 
-### 📷 SEBASTIAN FORERO MORENO  
-<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/29c1fa77c68269503c5f8987ef03d30840a661bf/sebastian.jpeg width="200">
-  
-**Rol:** QA Tester  
-**Bio:** Ingeniero de sistemas en formación, experiencia en el análisis de datos y creación de páginas web y su desarrollo.  
+---
 
+### 📷 Alejandra Abaunza Suárez  
+![Alejandra Abaunza](https://github.com/PUJ-ICM-2312/FaunaFinder/blob/be28590ce1e1edefb89f09bcfb2444a261828bdd/ale.jpeg)  
 
-### 📷  Juan Daniel Vargas
-<img src=https://github.com/PUJ-ICM-2312/FaunaFinder/blob/be28590ce1e1edefb89f09bcfb2444a261828bdd/JD.jpeg width="200">  
+- **Rol:** DevOps  
+- **Bio:** Con experiencia en desarrollo web.  
 
-**Rol:** Backend Developer  
-**Bio:** Ingeniero de sistemas nacido el 21 de Agosto de 2002, actualmente estudiando en la universidad Javeriana 
+---
+
+### 📷 Sebastián Forero Moreno  
+![Sebastián Forero](https://github.com/PUJ-ICM-2312/FaunaFinder/blob/29c1fa77c68269503c5f8987ef03d30840a661bf/sebastian.jpeg)  
+
+- **Rol:** QA Tester  
+- **Bio:** Formación en Ingeniería de Sistemas, con experiencia en análisis de datos y desarrollo web.  
+
+---
+
+### 📷 Juan Daniel Vargas  
+![Juan Daniel Vargas](https://github.com/PUJ-ICM-2312/FaunaFinder/blob/be28590ce1e1edefb89f09bcfb2444a261828bdd/JD.jpeg)  
+
+- **Rol:** Backend Developer  
+- **Bio:** Ingeniero de Sistemas, estudiante de la Universidad Javeriana.
 
 
 ---
