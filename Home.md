@@ -40,6 +40,6 @@ Este proyecto busca la publicación, cuidado y aprendizaje de diferentes especie
 [FaunaFinder](https://github.com/PUJ-ICM-2312/FaunaFinder/blob/68732c40ba8be18c6a2efd67c86af6c5861f17b5/FaunaFinder.pdf)
 
 
-[Mockups](https://www.figma.com/design/qmQq1oZ4Zw4WsqEtGL2Hlm/Fauna-Finder?node-id=0-1&p=f)
+[Mockups](https://github.com/PUJ-ICM-2312/FaunaFinder/wiki/MOKUPS)
 
 
