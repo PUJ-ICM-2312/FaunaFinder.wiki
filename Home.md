@@ -1,6 +1,6 @@
 <p align="center">
   <img src="https://github.com/PUJ-ICM-2312/FaunaFinder/blob/5edeb9ca4f1e3c5972d84c12fba994433f090328/Imagenes/ChatGPT%20Image%2010%20abr%202025%2C%2002_44_50%20p.m..png" 
-       width="250" height="150">
+       width="350" height="300">
 </p>
 
 # 🦁 FaunaFinder - Wiki  
