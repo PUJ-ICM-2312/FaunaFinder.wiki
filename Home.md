@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/PUJ-ICM-2312/FaunaFinder/blob/f29b4845ad202714e684a2e0d77aba60167cd634/logo.jpeg" 
+  <img src="https://github.com/PUJ-ICM-2312/FaunaFinder/blob/5edeb9ca4f1e3c5972d84c12fba994433f090328/Imagenes/ChatGPT%20Image%2010%20abr%202025%2C%2002_44_50%20p.m..png" 
        width="150" height="150">
 </p>
 
